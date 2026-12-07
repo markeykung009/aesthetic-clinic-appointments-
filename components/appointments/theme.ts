@@ -55,9 +55,9 @@ export const createAppTheme = (mode: PaletteMode) => {
     },
     shape: { borderRadius: 14 },
     typography: {
-      fontFamily: '"Noto Sans Thai", "Sarabun", Arial, sans-serif',
-      h4: { fontSize: "2rem", fontWeight: 800, letterSpacing: "-0.025em" },
-      h6: { fontSize: "1.08rem", fontWeight: 750 },
+      fontFamily: "var(--font-mitr), sans-serif",
+      h4: { fontSize: "2rem", fontWeight: 700, letterSpacing: "-0.025em" },
+      h6: { fontSize: "1.08rem", fontWeight: 700 },
       button: { textTransform: "none", fontWeight: 700 },
     },
     components: {

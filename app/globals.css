@@ -1,11 +1,41 @@
-* { box-sizing: border-box; }
-html { color-scheme: light; --focus-ring: #7139c6; }
-html[data-theme="dark"] { color-scheme: dark; --focus-ring: #c5a6ff; }
-body { margin: 0; transition: background-color 180ms ease; }
-::selection { background: #e4d2fb; color: #241a38; }
-html[data-theme="dark"] ::selection { background: #674792; color: #fff; }
-:focus-visible { outline: 2px solid var(--focus-ring); outline-offset: 2px; }
-button, a { touch-action: manipulation; }
+* {
+  box-sizing: border-box;
+}
+html {
+  color-scheme: light;
+  --focus-ring: #7139c6;
+}
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --focus-ring: #c5a6ff;
+}
+body {
+  margin: 0;
+  font-family: var(--font-mitr), sans-serif;
+  transition: background-color 180ms ease;
+}
+::selection {
+  background: #e4d2fb;
+  color: #241a38;
+}
+html[data-theme="dark"] ::selection {
+  background: #674792;
+  color: #fff;
+}
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+button,
+a {
+  touch-action: manipulation;
+}
 @media (prefers-reduced-motion: reduce) {
-  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
 }
