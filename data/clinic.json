@@ -1,0 +1,20 @@
+{
+  "doctors": [
+    { "id": "d1", "name": "พญ.สมมติ ใจดี" },
+    { "id": "d2", "name": "นพ.ตัวอย่าง รักงาน" }
+  ],
+  "treatments": [
+    { "id": "t1", "name": "Botox", "durationMin": 30 },
+    { "id": "t2", "name": "Filler", "durationMin": 45 },
+    { "id": "t3", "name": "HIFU", "durationMin": 60 },
+    { "id": "t4", "name": "Laser", "durationMin": 30 },
+    { "id": "t5", "name": "Facial Treatment", "durationMin": 90 }
+  ],
+  "appointments": [
+    { "id": "a1", "customerName": "มานี มีสุข", "phone": "0812345678", "treatmentId": "t1", "doctorId": "d1", "start": "2026-12-14T10:30:00+07:00", "status": "confirmed", "note": "" },
+    { "id": "a2", "customerName": "ปิติ ยิ้มแย้ม", "phone": "0898765432", "treatmentId": "t3", "doctorId": "d1", "start": "2026-12-14T11:00:00+07:00", "status": "pending", "note": "ลูกค้าใหม่" },
+    { "id": "a3", "customerName": "ชูใจ ใฝ่ดี", "phone": "0861112222", "treatmentId": "t2", "doctorId": "d2", "start": "2026-12-14T13:00:00+07:00", "status": "arrived", "note": "" },
+    { "id": "a4", "customerName": "วีระ กล้าหาญ", "phone": "0823334444", "treatmentId": "t5", "doctorId": "d2", "start": "2026-12-14T15:30:00+07:00", "status": "cancelled", "note": "เลื่อนไปสัปดาห์หน้า" },
+    { "id": "a5", "customerName": "สมศรี ดีใจ", "phone": "0845556666", "treatmentId": "t4", "doctorId": "d1", "start": "2026-12-15T17:00:00+07:00", "status": "pending", "note": "" }
+  ]
+}
